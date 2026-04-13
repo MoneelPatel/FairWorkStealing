@@ -1,0 +1,3 @@
+scheme,makespan,mean_sojourn,jains_index,utilization_std
+cooperative,2193.829830,1.502025,0.999926,0.006243
+selfish,2197.118701,1.527513,0.999939,0.005627
